@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TailorSite</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Toastr -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html"><i class="fa-solid fa-scissors me-2"></i>نظام إدارة الخياطة</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="mainNav">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">الخدمات</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">المعرض</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+      </ul>
+      <div class="d-flex gap-2">
+        <a href="login.html" class="btn btn-outline-secondary"><i class="fa-solid fa-right-to-bracket ms-1"></i>تسجيل الدخول</a>
+        <a href="signup.html" class="btn btn-primary"><i class="fa-solid fa-user-plus ms-1"></i>إنشاء حساب</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+    <header class="container my-4">
+      <div id="heroCarousel" class="carousel slide shadow rounded-4 overflow-hidden" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://picsum.photos/1200/400?random=1" class="d-block w-100" alt="">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>تفصيل احترافي</h5>
+              <p>جودة عالية وقياسات دقيقة</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/1200/400?random=2" class="d-block w-100" alt="">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>خدمات متنوعة</h5>
+              <p>بدل، أثواب، قمصان</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/1200/400?random=3" class="d-block w-100" alt="">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>مواعيد دقيقة</h5>
+              <p>التزام بالتسليم وخدمة عملاء مميزة</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">السابق</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">التالي</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container my-4">
+      <div class="row g-4">
+        <section class="col-lg-9">
+          <div class="row row-cols-1 row-cols-md-3 g-3">
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                  <i class="fa-solid fa-shirt fa-2x mb-3"></i>
+                  <h5 class="card-title">تفصيل حسب الطلب</h5>
+                  <p class="card-text">نُصمّم ملابسك حسب القياس بأسلوب عصري.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                  <i class="fa-solid fa-ruler-combined fa-2x mb-3"></i>
+                  <h5 class="card-title">قياسات دقيقة</h5>
+                  <p class="card-text">أدوات قياس احترافية لضمان أفضل ملاءمة.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                  <i class="fa-solid fa-truck-fast fa-2x mb-3"></i>
+                  <h5 class="card-title">تسليم سريع</h5>
+                  <p class="card-text">مواعيد تسليم واضحة والتزام كامل.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center my-4">
+            <button class="btn btn-outline-primary btn-lg" data-bs-toggle="modal" data-bs-target="#infoModal">
+              <i class="fa-regular fa-bell ms-1"></i> عرض إشعار + نافذة Modal (AJAX)
+            </button>
+          </div>
+        </section>
+
+        <aside class="col-lg-3">
+          <div class="p-3 bg-light rounded-3 border">
+            <h6 class="fw-bold mb-3"><i class="fa-solid fa-bullhorn ms-2"></i>أحدث الأخبار</h6>
+            <ul class="list-unstyled lh-lg mb-0">
+              <li><i class="fa-regular fa-circle-check ms-1"></i> افتتاح فرع جديد قريبًا</li>
+              <li><i class="fa-regular fa-circle-check ms-1"></i> خصم 20% على الأثواب</li>
+              <li><i class="fa-regular fa-circle-check ms-1"></i> عروض الصيف مستمرة</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Modal (content loaded via AJAX) -->
+    <div class="modal fade" id="infoModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title"><i class="fa-solid fa-circle-info ms-2"></i>معلومة مهمة</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="text-center py-4">... جارِ التحميل</div>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-center py-4 mt-5 border-top small text-muted">
+  <div class="container">
+    <div>© <span id="yr"></span> TailorSite — جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+        <!-- jQuery (required by assignment) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap JS + Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+    <!-- Toastr -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <!-- App JS -->
+    <script src="assets/js/app.js"></script>
+
+  </body>
+</html>
